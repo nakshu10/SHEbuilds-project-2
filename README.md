@@ -40,7 +40,18 @@ npm run preview
 Push the repository to GitHub, import it into Vercel, and use `npm run build` as the build command and `dist` as the output directory.
 
 ## Screenshots
-Add desktop and mobile screenshots here after running the project.
+<img width="1350" height="611" alt="image" src="https://github.com/user-attachments/assets/607c60b2-79db-4575-8c33-3605f90774dc" />
+<img width="1352" height="607" alt="image" src="https://github.com/user-attachments/assets/382076d3-2e4f-4fc3-9815-8adcd4096a8e" />
+<img width="1352" height="588" alt="image" src="https://github.com/user-attachments/assets/1db74a33-33e2-43b0-95a6-e5b75784b48d" />
+<img width="1352" height="578" alt="image" src="https://github.com/user-attachments/assets/770bf7ad-60c9-4f6f-bbf4-c1ad1c60d89c" />
+<img width="1351" height="608" alt="image" src="https://github.com/user-attachments/assets/f340e861-222b-4ec9-9099-3cf539076e56" />
+<img width="1352" height="596" alt="image" src="https://github.com/user-attachments/assets/f4c9b60b-357b-4d87-b148-0fb8e508853d" />
+
+
+
+
+
+
 
 ## AI usage note
 AI assistance was used to help scaffold the initial project structure, implement React components and styling, and prepare setup documentation. Review, test and understand the code before submission.
